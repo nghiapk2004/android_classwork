@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Student Manager</string>
+    <string name="menu_add_student">Thêm sinh viên</string>
+    <string name="add_student_title">Thêm sinh viên</string>
+    <string name="student_detail_title">Chi tiết sinh viên</string>
+    <string name="label_student_id">MSSV</string>
+    <string name="label_full_name">Họ tên</string>
+    <string name="label_phone">Số điện thoại</string>
+    <string name="label_address">Địa chỉ</string>
+    <string name="action_save_student">Lưu sinh viên</string>
+    <string name="action_update_student">Cập nhật</string>
+    <string name="error_empty_fields">Vui lòng nhập đầy đủ thông tin</string>
+    <string name="error_student_not_found">Không tìm thấy sinh viên</string>
+    <string name="student_added">Đã thêm sinh viên</string>
+    <string name="student_updated">Đã cập nhật sinh viên</string>
+    <string name="empty_students">Danh sách sinh viên trống. Thêm sinh viên mới từ menu.</string>
+</resources>

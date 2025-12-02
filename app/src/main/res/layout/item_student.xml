@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:minHeight="72dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/textStudentId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textAppearance="?attr/textAppearanceTitleLarge"
+        android:textSize="20sp"
+        android:text="SV000" />
+
+    <TextView
+        android:id="@+id/textStudentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceTitleMedium"
+        android:textSize="18sp"
+        android:textColor="?attr/colorOnBackground"
+        android:text="Họ tên" />
+
+</LinearLayout>
